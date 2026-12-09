@@ -104,3 +104,7 @@ Each level prints descriptions of the available flags and defaults.
 - **Partial exports**: Use `--resume` to pick up where you left off. The progress file lives alongside your GPX files.
 
 Happy exporting!
+
+---
+
+Made by [@dreamiurg](https://dreamiurg.net) in Seattle. If this saved you some time, you can [buy me a coffee](https://ko-fi.com/dreamiurg).
